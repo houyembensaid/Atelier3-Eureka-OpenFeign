@@ -1,5 +1,5 @@
 # Atelier 3 – Communication synchrone avec Eureka et OpenFeign
-
+**Réalisé par : Houyem Bensaid**
 Projet Maven multi-modules importable directement dans IntelliJ IDEA.
 
 ## Modules
